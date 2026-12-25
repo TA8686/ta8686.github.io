@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 820" role="img" aria-labelledby="title desc">
+<title id="title">LuxOS adaptive ecosystem</title>
+<desc id="desc">Conceptual architecture centered on individual authority, NX1 orchestration, device interfaces, network infrastructure, local intelligence and authorized external services.</desc>
+<rect width="680" height="820" rx="16" fill="#102f32"/>
+<rect x="120" y="25" width="440" height="85" rx="12" fill="#21494b" stroke="#79dcc0"/>
+<text x="340.0" y="57" font-size="22" fill="white" font-family="sans-serif" text-anchor="middle">Individual</text>
+<text x="340.0" y="84" font-size="16" fill="#c0ddd7" font-family="sans-serif" text-anchor="middle">Intent · Necessities · Authority</text>
+<path d="M340 110V155" fill="none" stroke="#79dcc0" stroke-width="2"/>
+<rect x="120" y="155" width="440" height="85" rx="12" fill="#21494b" stroke="#79dcc0"/>
+<text x="340.0" y="187" font-size="22" fill="white" font-family="sans-serif" text-anchor="middle">NX1 — Orchestration</text>
+<text x="340.0" y="214" font-size="16" fill="#c0ddd7" font-family="sans-serif" text-anchor="middle">Context · Policy · Coordination</text>
+<path d="M340 240V275H175V310" fill="none" stroke="#79dcc0" stroke-width="2"/>
+<path d="M340 275H505V310" fill="none" stroke="#79dcc0" stroke-width="2"/>
+<rect x="20" y="310" width="310" height="85" rx="12" fill="#21494b" stroke="#79dcc0"/>
+<text x="175.0" y="342" font-size="22" fill="white" font-family="sans-serif" text-anchor="middle">Device interfaces</text>
+<text x="175.0" y="369" font-size="16" fill="#c0ddd7" font-family="sans-serif" text-anchor="middle">Android · Linux</text>
+<rect x="350" y="310" width="310" height="85" rx="12" fill="#21494b" stroke="#79dcc0"/>
+<text x="505.0" y="342" font-size="22" fill="white" font-family="sans-serif" text-anchor="middle">Network Guardian</text>
+<text x="505.0" y="369" font-size="16" fill="#c0ddd7" font-family="sans-serif" text-anchor="middle">PX5 · Infrastructure</text>
+<path d="M340 275V430H175V465" fill="none" stroke="#79dcc0" stroke-width="2"/>
+<path d="M340 430H505V465" fill="none" stroke="#79dcc0" stroke-width="2"/>
+<rect x="20" y="465" width="310" height="85" rx="12" fill="#21494b" stroke="#79dcc0"/>
+<text x="175.0" y="497" font-size="22" fill="white" font-family="sans-serif" text-anchor="middle">Local intelligence</text>
+<text x="175.0" y="524" font-size="16" fill="#c0ddd7" font-family="sans-serif" text-anchor="middle">Models · Deterministic logic</text>
+<rect x="350" y="465" width="310" height="85" rx="12" fill="#21494b" stroke="#79dcc0"/>
+<text x="505.0" y="497" font-size="22" fill="white" font-family="sans-serif" text-anchor="middle">External intelligence</text>
+<text x="505.0" y="524" font-size="16" fill="#c0ddd7" font-family="sans-serif" text-anchor="middle">Authorized AI services</text>
+<path d="M340 430V585" fill="none" stroke="#79dcc0" stroke-width="2"/>
+<rect x="70" y="585" width="540" height="85" rx="12" fill="#21494b" stroke="#79dcc0"/>
+<text x="340.0" y="617" font-size="22" fill="white" font-family="sans-serif" text-anchor="middle">Information ecosystem</text>
+<text x="340.0" y="644" font-size="16" fill="#c0ddd7" font-family="sans-serif" text-anchor="middle">Files · Communications · Media</text>
+<rect x="20" y="705" width="640" height="85" rx="12" fill="#21494b" stroke="#79dcc0"/>
+<text x="340.0" y="737" font-size="22" fill="white" font-family="sans-serif" text-anchor="middle">Cross-cutting principles</text>
+<text x="340.0" y="764" font-size="16" fill="#c0ddd7" font-family="sans-serif" text-anchor="middle">Provenance · Continuity · Authorization · Adaptation</text>
+</svg>
